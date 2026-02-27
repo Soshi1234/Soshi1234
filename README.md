@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://apps.apple.com/developer/soshi-uejima/id1234567890"><img src="https://img.shields.io/badge/App_Store-2_Apps_Released-000000?logo=apple&logoColor=white" /></a>
   <a href="https://note.com/yohaku_lab_su"><img src="https://img.shields.io/badge/Note-開発者ブログ-41C9B4?logo=note&logoColor=white" /></a>
+  <a href="https://zenn.dev/soshi1234"><img src="https://img.shields.io/badge/Zenn-技術ブログ-3EA8FF?logo=zenn&logoColor=white" /></a>
   <a href="https://x.com/kanpailock"><img src="https://img.shields.io/badge/X-@kanpailock-1DA1F2?logo=x&logoColor=white" /></a>
 </p>
 
@@ -137,6 +138,7 @@
 | ✉️ Email | [kanpailock@gmail.com](mailto:kanpailock@gmail.com) |
 | 🐦 X | [@kanpailock](https://x.com/kanpailock) |
 | 📝 Note | [yohaku_lab_su](https://note.com/yohaku_lab_su) |
+| ✍️ Zenn | [soshi1234](https://zenn.dev/soshi1234) |
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Soshi1234&color=3B82F6&style=flat-square&label=Profile+Views" />
